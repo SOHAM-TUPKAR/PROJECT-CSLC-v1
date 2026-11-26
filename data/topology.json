@@ -1,0 +1,8 @@
+{
+  "Frontend": ["API_Gateway"],
+  "API_Gateway": ["Auth_Service", "Order_Service"],
+  "Auth_Service": ["Primary_DB", "Redis_Cache"],
+  "Order_Service": ["Primary_DB"],
+  "Primary_DB": [],
+  "Redis_Cache": []
+}

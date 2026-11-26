@@ -1,0 +1,15 @@
+2026-11-26T10:00:01.100Z [Redis_Cache] INFO: Heartbeat OK latency=2ms
+2026-11-26T10:00:01.120Z [Primary_DB] ERROR: Connection pool exhausted on 10.0.4.12 conn_id=8812 req=550e8400-e29b-41d4-a716-446655440000
+Traceback (most recent call last):
+  File "pool.py", line 42, in acquire
+2026-11-26T10:00:01.240Z [Primary_DB] ERROR: Connection pool exhausted on 10.0.4.12 conn_id=8813 req=660e8400-e29b-41d4-a716-446655440111
+2026-11-26T10:00:01.350Z [Primary_DB] ERROR: Connection pool exhausted on 10.0.4.15 conn_id=8814 req=770e8400-e29b-41d4-a716-446655440222
+2026-11-26T10:00:01.410Z [Auth_Service] ERROR: Database timeout waiting for Primary_DB retry=3 req=a9f1c2b8
+2026-11-26T10:00:01.450Z [Auth_Service] ERROR: Database timeout waiting for Primary_DB retry=4 req=b7e4d1c9
+2026-11-26T10:00:01.500Z [Order_Service] ERROR: Failed writing order to Primary_DB order_id=99102
+2026-11-26T10:00:01.520Z [Order_Service] ERROR: Failed writing order to Primary_DB order_id=99103
+2026-11-26T10:00:01.600Z [API_Gateway] ERROR: HTTP 502 Bad Gateway from Auth_Service req=c3a9f012
+2026-11-26T10:00:01.650Z [API_Gateway] ERROR: HTTP 502 Bad Gateway from Order_Service req=d4b8e123
+2026-11-26T10:00:01.700Z [Frontend] INFO: Loaded homepage banner user_id=4410
+2026-11-26T10:00:01.720Z [Frontend] ERROR: Checkout request failed status=502 session=11223344
+2026-11-26T10:00:01.780Z [Frontend] ERROR: Checkout request failed status=502 session=99887766
